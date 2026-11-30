@@ -297,8 +297,8 @@
           <a href="#faq">FAQ</a>
         </nav>
         <div class="nav-cta">
-          <span class="pill"><span class="dot"></span> Pre-launch</span>
-          <a class="btn btn-teal btn-sm" href="#directory">Explore the hub</a>
+          <span class="pill"><span class="dot" style="background:var(--up);box-shadow:0 0 0 3px color-mix(in srgb, var(--up) 25%, transparent)"></span> $AURM LIVE</span>
+          <a class="btn btn-teal btn-sm" href="https://montramarkets.xyz/token/0xba1439ee45456b04af1585ecab7fae3923aa7de2" target="_blank" rel="noopener">Trade $AURM</a>
         </div>
       </div>
     </header>
@@ -311,22 +311,33 @@
         <div class="wrap">
           <div class="hero-in">
             <div class="status-line">
-              <span class="pill"><span class="dot"></span> $AURM — pre-launch · no contract yet</span>
+              <span class="pill"><span class="dot" style="background:var(--up);box-shadow:0 0 0 3px color-mix(in srgb, var(--up) 25%, transparent)"></span> $AURM — LIVE on Montra</span>
               <span class="pill">Built on Elysium Network</span>
             </div>
             <h1>One hexagon.<br /><span class="accent">Every project connected.</span></h1>
             <p class="lede">Aurelium is the <b>hub token of Elysium</b>. A hexagon is the shape of a network — every cell touches the next. This hub maps the projects building on Elysium, tracks their live prices from Montra Markets, and gives them one shared center: <b>$AURM</b>.</p>
             <div class="hero-actions">
-              <a class="btn btn-teal" href="#directory">Browse the directory</a>
+              <a class="btn btn-teal" href="https://montramarkets.xyz/token/0xba1439ee45456b04af1585ecab7fae3923aa7de2" target="_blank" rel="noopener">Trade $AURM on Montra</a>
+              <a class="btn btn-on-dark" href="#directory">Browse the directory</a>
               <a class="btn btn-on-dark" href="#network">See the network map</a>
             </div>
-            <div class="hero-facts" role="list" aria-label="Planned launch parameters">
+            <div style="margin-top:18px">
+              <div style="font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#8fd8d2;margin-bottom:8px">Contract address — verify before you trade</div>
+              <div class="ca-row">
+                <span class="ca-box" style="background:rgba(4,26,34,.72);color:#eafcff;border-color:rgba(140,230,220,.4)">0xba1439ee45456b04af1585ecab7fae3923aa7de2</span>
+                <button class="copy-btn" type="button" id="heroCopy" style="background:rgba(6,36,45,.65);color:#eafcff;border-color:rgba(140,230,220,.5)">Copy CA</button>
+                <span class="copy-ok">Copied</span>
+              </div>
+            </div>
+            <div class="hero-facts" role="list" aria-label="Launch parameters">
               <div class="fact" role="listitem"><div class="k">Token</div><div class="v">$AURM</div></div>
-              <div class="fact" role="listitem"><div class="k">Status</div><div class="v">Pre-launch</div></div>
-              <div class="fact" role="listitem"><div class="k">Planned supply</div><div class="v">1,000,000,000</div></div>
-              <div class="fact" role="listitem"><div class="k">Planned pair</div><div class="v">HYPE</div></div>
-              <div class="fact" role="listitem"><div class="k">Launch venue</div><div class="v">Montra</div></div>
-              <div class="fact" role="listitem"><div class="k">Contract</div><div class="v">TBA</div></div>
+              <div class="fact" role="listitem"><div class="k">Status</div><div class="v">LIVE</div></div>
+              <div class="fact" role="listitem"><div class="k">Price</div><div class="v" id="aurmPrice">$0.00000297</div></div>
+              <div class="fact" role="listitem"><div class="k">Supply</div><div class="v">1,000,000,000</div></div>
+              <div class="fact" role="listitem"><div class="k">Pair</div><div class="v">HYPE</div></div>
+              <div class="fact" role="listitem"><div class="k">Fee</div><div class="v">3%</div></div>
+              <div class="fact" role="listitem"><div class="k">Venue</div><div class="v">Montra</div></div>
+              <div class="fact" role="listitem"><div class="k">Contract</div><div class="v">0xba14…a7de2</div></div>
             </div>
           </div>
         </div>
@@ -393,7 +404,7 @@
         <div class="wrap">
           <div class="sec-head reveal">
             <h2>How Aurelium works</h2>
-            <p>Honest mechanics, in stages. The hub — this site and its live directory — is real today. The token and the vault follow in order, and nothing here pretends otherwise.</p>
+            <p>Honest mechanics, in stages. The hub — this site and its live directory — is real today, and $AURM is now live on Montra. The vault follows next, and nothing here pretends otherwise.</p>
           </div>
           <div class="phase-grid">
             <article class="phase reveal">
@@ -403,10 +414,10 @@
               <div class="when"><span class="tag live">Live</span></div>
             </article>
             <article class="phase reveal">
-              <div class="step">STAGE 2 — LAUNCH</div>
+              <div class="step">STAGE 2 — LAUNCHED</div>
               <h3>$AURM on Montra</h3>
-              <p>$AURM launches on Montra the same way Helisum did: a plain ERC-20, 1 billion supply, paired with HYPE, 3% trading fee to the creator wallet. No presale, no private round — one public launch, and the contract address gets published here first.</p>
-              <div class="when"><span class="tag soon">Next</span></div>
+              <p>$AURM launched on Montra on 1 December 2026, the same way Helisum did: a plain ERC-20, 1 billion supply, paired with HYPE, 3% trading fee to the creator wallet. No presale, no private round — one public launch. Official contract: <span class="mono">0xba1439ee45456b04af1585ecab7fae3923aa7de2</span>.</p>
+              <div class="when"><span class="tag live">Live</span></div>
             </article>
             <article class="phase reveal">
               <div class="step">STAGE 3 — THE VAULT</div>
@@ -428,11 +439,11 @@
           <div class="road reveal">
             <div class="road-item">
               <div><div class="ph">Phase 1 — The Hub</div><span class="tag live">Now</span></div>
-              <p>The Aurelium website and live Elysium directory launch: hexagon network map, featured projects, live Montra prices. The hub exists before the token does.</p>
+              <p>The Aurelium website and live Elysium directory launch: hexagon network map, featured projects, live Montra prices. The hub came first — $AURM has now joined it.</p>
             </div>
             <div class="road-item">
-              <div><div class="ph">Phase 2 — Launch</div><span class="tag soon">Next</span></div>
-              <p>$AURM launches on Montra Markets (Elysium): 1B supply, HYPE pair, 3% fee. Contract address published on this page and announced from the official Aurelium account — anything trading as AURM before that is not Aurelium.</p>
+              <div><div class="ph">Phase 2 — Launch</div><span class="tag live">Live</span></div>
+              <p>$AURM launched on Montra Markets (Elysium) on 1 December 2026: 1B supply, HYPE pair, 3% fee. Official contract: <span class="mono">0xba1439ee45456b04af1585ecab7fae3923aa7de2</span> — verify it here before trading; any other token using the AURM name or a different address is an impostor.</p>
             </div>
             <div class="road-item">
               <div><div class="ph">Phase 3 — The Vault</div><span class="tag">Planned</span></div>
@@ -459,7 +470,7 @@
             </details>
             <details>
               <summary>Is $AURM live yet? What is the contract address?</summary>
-              <p>Not yet. Aurelium is pre-launch: there is <b>no official $AURM contract address</b>, and the token does not trade anywhere. When it launches on Montra, the real contract address will be published on this page first. Any token calling itself AURM before that announcement is an impostor — do not buy it.</p>
+              <p>Yes — $AURM is <b>live and trading on Montra Markets</b> (Elysium), launched 1 December 2026 with a HYPE pair and a 3% fee. The one official contract address is <b class="mono">0xba1439ee45456b04af1585ecab7fae3923aa7de2</b>. Trade it here: <a href="https://montramarkets.xyz/token/0xba1439ee45456b04af1585ecab7fae3923aa7de2" target="_blank" rel="noopener">montramarkets.xyz/token/0xba1439ee45456b04af1585ecab7fae3923aa7de2</a>. Any other token calling itself AURM, or using a different contract address, is an impostor — do not buy it.</p>
             </details>
             <details>
               <summary>Where do the prices on this page come from?</summary>
@@ -471,11 +482,11 @@
             </details>
             <details>
               <summary>How will the 3% fee work?</summary>
-              <p>At launch, $AURM trades on Montra with a 3% fee routed to the creator wallet — the standard Montra launch setup, the same as Helisum. In Phase 3, a vault contract takes over that stream to support new Elysium launches and share fees with holders. The vault does not exist yet; it is a roadmap item, not a live product.</p>
+              <p>$AURM now trades live on Montra with a 3% fee routed to the creator wallet — the standard Montra launch setup, the same as Helisum. In Phase 3, a vault contract takes over that stream to support new Elysium launches and share fees with holders. The vault does not exist yet; it is a roadmap item, not a live product.</p>
             </details>
             <details>
               <summary>Is this financial advice?</summary>
-              <p>No. Aurelium is a pre-launch community token project and this page is its directory and documentation, not advice. Cryptocurrencies are volatile and can lose all value — never spend what you cannot afford to lose, and always verify contract addresses on this page before trading anything.</p>
+              <p>No. Aurelium is a live community token project and this page is its directory and documentation, not advice. Cryptocurrencies are volatile and can lose all value — never spend what you cannot afford to lose, and always verify the contract address on this page (0xba1439ee45456b04af1585ecab7fae3923aa7de2) before trading anything.</p>
             </details>
           </div>
         </div>
@@ -496,7 +507,7 @@
             <a href="https://montramarkets.xyz/token/0x32193afd14c53f12c45a4c04eca9f7ba98e3ec71" target="_blank" rel="noopener">EACCAT on Montra ↗</a>
           </nav>
         </div>
-        <p class="disclaimer">Aurelium ($AURM) is a pre-launch token project on the Elysium Network. It has not launched and has no contract address yet — beware of impostor tokens using the AURM name. Prices, market caps, holder counts and volumes shown here come from the Montra Markets API and refresh every five minutes; when the API is unreachable, a labeled snapshot from 1 December 2026 is shown instead. Nothing on this page is financial advice. Cryptocurrencies are volatile and can lose all value.</p>
+        <p class="disclaimer">Aurelium ($AURM) is live on the Elysium Network, trading on Montra Markets. The only official contract address is 0xba1439ee45456b04af1585ecab7fae3923aa7de2 — beware of impostor tokens using the AURM name or any other address. Prices, market caps, holder counts and volumes shown here come from the Montra Markets API and refresh every five minutes; when the API is unreachable, a labeled snapshot from 1 December 2026 is shown instead. Nothing on this page is financial advice. Cryptocurrencies are volatile and can lose all value.</p>
       </div>
     </footer>
 
@@ -558,6 +569,8 @@
          Snapshot verified from the Montra Markets API on 1 Dec 2026,
          ~01:15 WIB. It is only a fallback: live fetches replace it,
          and the page labels which one it is showing. */
+      var AURM_ADDR = '0xba1439ee45456b04af1585ecab7fae3923aa7de2';
+      var AURM = { price: 0.0000029703, change: null, mcap: 2970, holders: 3 };
       var MONTRA_ADDR = '0x063f7cc5339f92a5fd7baf3d22233044fda1f327';
       var ELYS10_ADDR = '0xa72442d9c54b5911a5548e78d55b33859d9aabbc';
       var HELISUM_ADDR = '0xb7595111368d7eeaa677c91e5c21c522dff7a878';
@@ -762,6 +775,7 @@
         return { x: 320 + 160 * Math.cos(a), y: 280 + 160 * Math.sin(a), r: 66 };
       }
       function liveSub(key) {
+        if (key === 'aurm') return fmtPrice(AURM.price);
         var f = featByKey(key);
         if (f && f.addr) return fmtPrice(f.price);
         return null;
@@ -826,12 +840,13 @@
         var el = document.getElementById('hexDetail');
         var html = '';
         if (selectedHex === 'aurm') {
-          html = '<div class="role">The Hub \u00b7 Center Cell</div>'
+          html = '<div class="role">The Hub \u00b7 Center Cell \u00b7 Live</div>'
             + '<h3>Aurelium <span class="sym">$AURM</span></h3>'
-            + '<p>The hub token of Elysium. Every project on the chain gets a cell around this center — and after launch, the fee stream that flows through $AURM is what feeds the network back.</p>'
-            + statGrid([['Status', 'Pre-launch'], ['Contract', 'TBA'], ['Planned supply', '1,000,000,000'], ['Planned pair / fee', 'HYPE \u00b7 3%']])
-            + '<p><b>No contract exists yet.</b> When $AURM launches on Montra, the address is published here first — anything trading as AURM before that is an impostor.</p>'
-            + '<div class="detail-actions"><a class="btn btn-teal btn-sm" href="#directory">Browse the directory</a><a class="btn btn-ghost btn-sm" href="#how">How it works</a></div>';
+            + '<p>The hub token of Elysium — now live and trading on Montra. Every project on the chain gets a cell around this center, and the fee stream that flows through $AURM is what feeds the network back.</p>'
+            + statGrid([['Status', 'LIVE on Montra'], ['Price', fmtPrice(AURM.price)], ['Market cap', fmtUSD(AURM.mcap)], ['Holders', fmtNum(AURM.holders)], ['Supply', '1,000,000,000'], ['Pair / fee', 'HYPE \u00b7 3%']])
+            + '<div class="ca-row"><span class="ca-box">' + AURM_ADDR + '</span><button class="copy-btn" type="button" id="detailCopy">Copy CA</button><span class="copy-ok">Copied</span></div>'
+            + '<p><b>Verify the address.</b> The CA above is the only official $AURM contract — any other token using the AURM name or a different address is an impostor.</p>'
+            + '<div class="detail-actions">' + tradeBtn(AURM_ADDR) + '<a class="btn btn-ghost btn-sm" href="#directory">Browse the directory</a><a class="btn btn-ghost btn-sm" href="#how">How it works</a></div>';
         } else if (selectedHex === 'elysium') {
           html = '<div class="role">The Chain</div>'
             + '<h3>Elysium Network</h3>'
@@ -862,8 +877,12 @@
         el.innerHTML = html;
         var dc = document.getElementById('detailCopy');
         if (dc) {
-          var f2 = featByKey(selectedHex);
-          dc.addEventListener('click', function () { copyText(f2.addr, dc); });
+          if (selectedHex === 'aurm') {
+            dc.addEventListener('click', function () { copyText(AURM_ADDR, dc); });
+          } else {
+            var f2 = featByKey(selectedHex);
+            if (f2 && f2.addr) dc.addEventListener('click', function () { copyText(f2.addr, dc); });
+          }
         }
       }
       function selectHex(key) {
@@ -919,9 +938,28 @@
           })
           .catch(function () { refreshNotes(); });
       }
-      function refreshAll() { fetchTokens(); fetchFeatured(); }
+      function fetchAurm() {
+        if (!window.fetch) return;
+        fetch('https://api.montramarkets.xyz/api/tokens/' + AURM_ADDR, { cache: 'no-store' })
+          .then(function (r) { if (!r.ok) throw new Error('bad'); return r.json(); })
+          .then(function (d) {
+            if (d && !d.error) {
+              applyTokenData(AURM, d);
+              lastFetchOk = Date.now();
+              var hp = document.getElementById('aurmPrice');
+              if (hp) hp.textContent = fmtPrice(AURM.price);
+              buildHexMap();
+              if (selectedHex === 'aurm') renderDetail();
+              refreshNotes();
+            }
+          })
+          .catch(function () { /* keep verified snapshot: $0.00000297, ~$2,970 mcap, 3 holders (1 Dec 2026, 01:32 WIB) */ });
+      }
+      function refreshAll() { fetchTokens(); fetchFeatured(); fetchAurm(); }
 
       /* ================= wiring ================= */
+      var heroCopyBtn = document.getElementById('heroCopy');
+      if (heroCopyBtn) heroCopyBtn.addEventListener('click', function () { copyText(AURM_ADDR, heroCopyBtn); });
       document.getElementById('dirSearch').addEventListener('input', renderDirectory);
       document.getElementById('dirRefresh').addEventListener('click', function () {
         document.getElementById('refreshNote').textContent = 'Refreshing from Montra Markets\u2026';
